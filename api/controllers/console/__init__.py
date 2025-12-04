@@ -69,6 +69,11 @@ from .app import (
     workflow_statistic,
 )
 
+#  add
+from .app.custom_admin_app_api import AdminCreateAppApi
+api.add_resource(AdminCreateAppApi, "/admin/app/create")
+
+
 # Import auth controllers
 from .auth import activate, data_source_bearer_auth, data_source_oauth, forgot_password, login, oauth, oauth_server
 
